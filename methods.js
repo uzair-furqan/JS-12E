@@ -1,6 +1,6 @@
 // let fruit1 = "mango"
 
-let fruits = ["banana" , "magno" , "strawberry" ,"orange" ,"peach" ,"pineapple"];
+let fruits = ["banana" , "mango" , "strawberry" ,"orange" ,"peach" ,"pineapple"];
 
 let students = 
 [
@@ -16,8 +16,9 @@ students[1].unshift("student")
 console.log(students)
 
 
-
-
+    
+console.log(fruits.includes("mango"))
+console.log(fruits.indexOf("orange"));
 
 // fruits.push("kiwi"); //adds element in the last
 // fruits.pop() //removes the last element
