@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM | JS</title>
+</head>
+<body>
+    <h1 id="heading" class="head">Document Object Model 1</h1>
+    <h1  class="head">Document Object Model 2</h1>
+    <h1  class="head">Document Object Model 3</h1>
+
+
+    <script>
+        // selector in js
+        
+        // let heading = document.getElementById("heading");
+        // // let head1 = document.getElementsByClassName("head");
+        // // let head2 = document.getElementsByTagName("h1");   
+        // let head3 = document.querySelector(".head");
+        // let head4  = document.querySelectorAll(".head")
+        // console.log(head4);
+        document.title = "changed the title"
+
+        
+        console.log(document.title)
+
+        let headings = document.querySelectorAll("h1");
+        console.log(headings)
+        headings[0].textContent = "the value has been changed"
+        headings[0].style.color = "blue"
+    </script>
+</body>
+</html>
