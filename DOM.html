@@ -4,14 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DOM | JS</title>
+    <style>
+        #box
+        {
+            width: 200px;
+            height: 200px;
+            background-color: black;
+        }
+    </style>
 </head>
 <body>
+    <div id="box"></div>
     <h1 id="heading" class="head">Document Object Model 1</h1>
-    <h1  class="head">Document Object Model 2</h1>
-    <h1  class="head">Document Object Model 3</h1>
+
 
 
     <script>
+
+        let headign = document.getElementById("heading");
+        let box = document.getElementById("box");
+
+        headign.addEventListener("click" , function () {
+            // box.style.backgroundColor = "blue"
+            document.title = "we changed the title again";
+          })
+
         // selector in js
         
         // let heading = document.getElementById("heading");
@@ -20,15 +37,22 @@
         // let head3 = document.querySelector(".head");
         // let head4  = document.querySelectorAll(".head")
         // console.log(head4);
-        document.title = "changed the title"
+        // document.title = "changed the title"
 
         
-        console.log(document.title)
+        // console.log(document.title)
 
-        let headings = document.querySelectorAll("h1");
-        console.log(headings)
-        headings[0].textContent = "the value has been changed"
-        headings[0].style.color = "blue"
+        // let headings = document.querySelectorAll("h1");
+        // console.log(headings)
+        // headings[0].textContent = "the value has been changed"
+        // headings[0].style.color = "blue"
+        // console.log(document)
+
+        // let heading = document.querySelector("h1");
+
+        // heading.style.color = "#9243BA"
+        // document.title = "WE CHANGED THE TITLE"
+        // document.body.style.backgroundColor= "red"
     </script>
 </body>
 </html>
