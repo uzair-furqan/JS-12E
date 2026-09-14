@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box
+        {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background-color: blue;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box" id="box"></div>
+    <h1 id="head">this is the box</h1>
+
+
+    <script>
+        let box = document.getElementById("box")
+        let head = document.getElementById("head")
+
+        box.addEventListener("click" , function () {
+            box.style.backgroundColor = "red";
+            head.textContent = "The box clicked";
+          })
+        box.addEventListener("dblclick" , function () {
+            box.style.backgroundColor = "black";
+            head.textContent = "The box double clicked";
+          })
+        box.addEventListener("mouseenter" , function () {
+            box.style.backgroundColor = "yellow";
+            head.textContent = "The mouse is entered";
+          })
+        box.addEventListener("mouseleave" , function () {
+            box.style.backgroundColor = "green";
+            head.textContent = "The mouse is left";
+          })
+        box.addEventListener("moused own" , function () {
+            box.style.backgroundColor = "pink";
+            head.textContent = "The mouse is clicked";
+          })
+        document.addEventListener("mousemove" , function(e){
+            box.style.left = e.clientX-150 + "px";
+            box.style.top = e.clientY-150 + "px";
+        })
+
+
+          
+    </script>
+</body>
+</html>
